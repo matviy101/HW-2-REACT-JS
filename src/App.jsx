@@ -6,7 +6,7 @@ import Button from "./button.jsx"
 function App() {
 
   function handleClick() {
-    console.log('Button clicked')
+    console.log('Button has been clicked')
   }
 
   return (
